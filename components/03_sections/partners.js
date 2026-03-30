@@ -11,7 +11,7 @@ const data = {
   title: "Meet our partners for the TUM.ai ",
   title_highlighted: "Makeathon 2026!",
   paragraph:
-    'A strong hackathon weekend needs more than just motivated teams ... it requires real industry use cases. That\'s why we are thrilled to introduce the partners supporting this year\'s mission: "AI for everyone."',
+    'A strong hackathon weekend needs more than just motivated teams. It requires real industry use cases. That\'s why we are thrilled to introduce the partners supporting this year\'s Makeathon.',
   partners: [
     {
       name: "osapiens",
