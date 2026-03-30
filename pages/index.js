@@ -8,6 +8,7 @@ import Roadmap from "../components/03_sections/roadmap";
 import Banner from "../components/03_sections/banner";
 import Speakers from "../components/03_sections/speakers";
 import Sponsors from "../components/03_sections/sponsors";
+import Partners from "../components/03_sections/partners";
 import PreviousSponsors from "../components/03_sections/previousSponsors";
 import Stories from "../components/03_sections/stories";
 import Tracks from "../components/03_sections/tracks";
@@ -41,6 +42,9 @@ export default function Home() {
         <About />
         <Roadmap />
         <Video />
+        <Element name="partners">
+          <Partners />
+        </Element>
         {/* <Banner /> */}
         {/*<FullscreenPicture />
         <Element name="tracks">
@@ -53,7 +57,7 @@ export default function Home() {
           <Stories />
         </Element>
 
-        {/*<Sponsors />*/}
+        {/* <Sponsors /> */}
         <SponsorInfo />
         <Element name="faqs">
           <Faqs />
